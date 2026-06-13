@@ -1,0 +1,12 @@
+# Bloquear acesso direto a arquivos sensíveis
+<FilesMatch "\.(sqlite|db|sql|log)$">
+    Require all denied
+</FilesMatch>
+
+# Bloquear acesso a arquivos ocultos
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Impedir listagem de diretórios
+Options -Indexes
